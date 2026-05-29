@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+  <title>FUHX STORE — Guild TCP & Bot | নরমাল ও প্রিমিয়াম</title>
+  <meta name="description" content="পাইকারি দামে GUILD TCP কিনুন। Normal TCP ৳700 এবং Premium TCP ৳1200। FUHX STORE এর সেরা অফার।">
+
+  <link rel="icon" type="image/png" href="https://i.postimg.cc/wMQHjhM1/Picsart-26-05-29-14-04-15-653.png">
+  <link rel="apple-touch-icon" href="https://i.postimg.cc/wMQHjhM1/Picsart-26-05-29-14-04-15-653.png">
+  <meta property="og:image" content="https://i.postimg.cc/wMQHjhM1/Picsart-26-05-29-14-04-15-653.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --primary: #0061FF;
+      --accent: #00D4FF;
+      --accent2: #8B5CF6;
+      --bg: #050D1A;
+      --card: rgba(10,22,45,0.85);
+      --border: rgba(0,97,255,0.25);
+      --border-glow: rgba(0,212,255,0.4);
+      --text: #E8F4FF;
+      --text-sub: #7BA3CC;
+      --green: #00E676;
+      --purple: #A78BFA;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+
+    body {
+      background: var(--bg);
+      font-family: 'Hind Siliguri', sans-serif;
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 20% 20%, rgba(0,97,255,0.1) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 40% at 80% 80%, rgba(139,92,246,0.1) 0%, transparent 60%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,97,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(139,92,246,0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 1.2rem 1rem 3rem;
+      position: relative;
+      z-index: 2;
+      animation: fadeUp 0.5s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(0,97,255,0.1);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 5px 14px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-sub);
+      text-decoration: none;
+      margin-bottom: 1rem;
+      transition: all 0.2s;
+    }
+
+    .back-btn:hover {
+      background: rgba(0,97,255,0.2);
+      color: var(--text);
+      transform: translateX(-3px);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .header h1 {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: clamp(1.7rem, 7vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: 1px;
+      background: linear-gradient(135deg, #FFFFFF, var(--accent), var(--purple));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 15px rgba(0,212,255,0.3));
+    }
+
+    .header p {
+      font-size: 0.8rem;
+      color: var(--text-sub);
+      margin-top: 5px;
+    }
+
+    .header-line {
+      width: 60px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      margin: 10px auto 0;
+    }
+
+    .banner-card {
+      position: relative;
+      border-radius: 1.4rem;
+      overflow: hidden;
+      border: 1px solid var(--border-glow);
+      box-shadow: 0 0 25px rgba(0,212,255,0.1), 0 20px 40px rgba(0,0,0,0.4);
+      margin-bottom: 1.4rem;
+      transition: all 0.3s ease;
+    }
+
+    .banner-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 40px rgba(0,212,255,0.2), 0 25px 45px rgba(0,0,0,0.5);
+    }
+
+    .banner-card img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+    }
+
+    .section-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-sub);
+      margin: 1.2rem 0 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, var(--border), transparent);
+    }
+
+    /* BOT CARDS */
+    .bot-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .bot-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 1.4rem;
+      padding: 1.3rem 1.2rem;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.2);
+      backdrop-filter: blur(10px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bot-card::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 4px;
+      border-radius: 4px 0 0 4px;
+      transition: all 0.3s;
+    }
+
+    .card-normal::before { background: linear-gradient(180deg, var(--accent), var(--primary)); }
+    .card-premium::before { background: linear-gradient(180deg, var(--purple), #5B21B6); }
+
+    .bot-card:hover {
+      transform: translateY(-3px) translateX(3px);
+      border-color: rgba(0,212,255,0.35);
+      box-shadow: 0 0 20px rgba(0,97,255,0.2), 0 15px 25px rgba(0,0,0,0.3);
+    }
+
+    .card-premium:hover {
+      border-color: rgba(139,92,246,0.35);
+      box-shadow: 0 0 20px rgba(139,92,246,0.2), 0 15px 25px rgba(0,0,0,0.3);
+    }
+
+    .bot-card.selected {
+      transform: scale(1.01) translateX(3px);
+    }
+
+    .card-normal.selected {
+      border-color: var(--accent);
+      background: rgba(0,212,255,0.07);
+      box-shadow: 0 0 30px rgba(0,212,255,0.2);
+    }
+
+    .card-premium.selected {
+      border-color: var(--purple);
+      background: rgba(139,92,246,0.07);
+      box-shadow: 0 0 30px rgba(139,92,246,0.2);
+    }
+
+    .bot-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .bot-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+    }
+
+    .icon-normal { background: linear-gradient(135deg, rgba(0,212,255,0.2), rgba(0,97,255,0.05)); color: var(--accent); }
+    .icon-premium { background: linear-gradient(135deg, rgba(139,92,246,0.25), rgba(91,33,182,0.05)); color: var(--purple); }
+
+    .bot-title-area { flex: 1; }
+
+    .bot-title {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: clamp(1rem, 4.5vw, 1.25rem);
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: 0.3px;
+    }
+
+    .premium-badge {
+      background: linear-gradient(135deg, var(--accent2), #7C3AED);
+      font-size: 0.55rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 100px;
+      color: white;
+      display: inline-block;
+      vertical-align: middle;
+      margin-left: 6px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .bot-price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+    }
+
+    .bot-price {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: clamp(1.2rem, 5.5vw, 1.6rem);
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .bot-sub-tag {
+      font-size: 0.62rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 100px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .tag-normal { background: rgba(0,212,255,0.1); color: var(--accent); border: 1px solid rgba(0,212,255,0.3); }
+    .tag-premium { background: rgba(139,92,246,0.1); color: var(--purple); border: 1px solid rgba(139,92,246,0.3); }
+
+    .bot-features {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-top: 0.6rem;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      color: var(--text-sub);
+    }
+
+    .feature-item i {
+      font-size: 0.6rem;
+      color: var(--green);
+    }
+
+    .select-label {
+      margin-top: 0.8rem;
+      font-size: 0.7rem;
+      color: var(--text-sub);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .bot-card.selected .select-label { color: var(--green); }
+
+    /* ORDER BUTTON */
+    .order-btn {
+      width: 100%;
+      background: linear-gradient(95deg, #0040CC, #0061FF, #00A8CC);
+      border: none;
+      padding: 1rem;
+      font-family: 'Rajdhani', sans-serif;
+      font-size: clamp(1.1rem, 5vw, 1.3rem);
+      font-weight: 700;
+      color: white;
+      border-radius: 3rem;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 20px rgba(0,97,255,0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .order-btn:hover {
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 15px 30px rgba(0,97,255,0.5);
+    }
+
+    .order-btn:active { transform: scale(0.98); }
+
+    .order-row {
+      display: flex;
+      gap: 0.7rem;
+      margin-top: 0.8rem;
+    }
+
+    .order-alt-btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 0.75rem;
+      border-radius: 3rem;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: all 0.25s;
+      border: 1px solid;
+    }
+
+    .wa-btn { background: rgba(37,211,102,0.1); border-color: rgba(37,211,102,0.3); color: #25D366; }
+    .wa-btn:hover { background: rgba(37,211,102,0.2); box-shadow: 0 0 20px rgba(37,211,102,0.25); transform: translateY(-2px); }
+    .tg-btn { background: rgba(0,136,204,0.1); border-color: rgba(0,136,204,0.3); color: #0088CC; }
+    .tg-btn:hover { background: rgba(0,136,204,0.2); box-shadow: 0 0 20px rgba(0,136,204,0.25); transform: translateY(-2px); }
+
+    @media (max-width: 420px) {
+      .container { padding: 1rem 0.8rem 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> হোমে ফিরুন</a>
+
+  <div class="header">
+    <h1><i class="fas fa-robot"></i> GUILD TCP & BOT</h1>
+    <p>FUHX STORE — প্রিমিয়াম বট সলিউশন</p>
+    <div class="header-line"></div>
+  </div>
+
+  <div class="banner-card">
+    <img src="https://i.postimg.cc/zXCmbX02/20260407-011235.jpg" alt="FUHX FF Bot Banner">
+  </div>
+
+  <div class="section-label"><i class="fas fa-robot" style="font-size:0.7rem;color:var(--accent);"></i> প্ল্যান বেছে নিন</div>
+
+  <div class="bot-cards">
+
+    <!-- NORMAL TCP -->
+    <div class="bot-card card-normal" id="normalBot">
+      <div class="bot-header">
+        <div class="bot-icon icon-normal"><i class="fas fa-robot"></i></div>
+        <div class="bot-title-area">
+          <div class="bot-title">GUILD TCP</div>
+          <span class="bot-sub-tag tag-normal">Normal Plan</span>
+        </div>
+      </div>
+      <div class="bot-price-row">
+        <span class="bot-price">৳700</span>
+      </div>
+      <div class="bot-features">
+        <div class="feature-item"><i class="fas fa-check-circle"></i> ২ মাসের সাবস্ক্রিপশন</div>
+        <div class="feature-item"><i class="fas fa-check-circle"></i> GUILD TCP সম্পূর্ণ ফাংশনাল</div>
+        <div class="feature-item"><i class="fas fa-check-circle"></i> দ্রুত ডেলিভারি</div>
+      </div>
+      <div class="select-label" id="normalLabel">
+        <i class="fas fa-hand-pointer"></i> ক্লিক করে সিলেক্ট করুন
+      </div>
+    </div>
+
+    <!-- PREMIUM TCP -->
+    <div class="bot-card card-premium" id="premiumBot">
+      <div class="bot-header">
+        <div class="bot-icon icon-premium"><i class="fas fa-crown"></i></div>
+        <div class="bot-title-area">
+          <div class="bot-title">
+            GUILD TCP
+            <span class="premium-badge">PREMIUM</span>
+          </div>
+          <span class="bot-sub-tag tag-premium">Premium Plan</span>
+        </div>
+      </div>
+      <div class="bot-price-row">
+        <span class="bot-price">৳1200</span>
+      </div>
+      <div class="bot-features">
+        <div class="feature-item"><i class="fas fa-check-circle"></i> ২ মাসের সাবস্ক্রিপশন</div>
+        <div class="feature-item"><i class="fas fa-check-circle"></i> সব ফিচার আনলক + প্রাইভেট বট</div>
+        <div class="feature-item"><i class="fas fa-check-circle"></i> ULTRA PREMIUM সুবিধা</div>
+        <div class="feature-item"><i class="fas fa-check-circle"></i> প্রায়োরিটি সাপোর্ট</div>
+      </div>
+      <div class="select-label" id="premiumLabel">
+        <i class="fas fa-hand-pointer"></i> ক্লিক করে সিলেক্ট করুন
+      </div>
+    </div>
+
+  </div>
+
+  <button class="order-btn" id="orderBtn">
+    <i class="fab fa-whatsapp"></i> অর্ডার করুন
+  </button>
+
+  <div class="order-row">
+    <a href="https://chat.whatsapp.com/KFwii77LV9n0uwbBkumYyf" target="_blank" class="order-alt-btn wa-btn">
+      <i class="fab fa-whatsapp"></i> WhatsApp Group
+    </a>
+    <a href="https://t.me/Fuhxff" target="_blank" class="order-alt-btn tg-btn">
+      <i class="fab fa-telegram"></i> Telegram
+    </a>
+  </div>
+
+</div>
+
+<script>
+  let selectedType = null;
+  const normalBot = document.getElementById('normalBot');
+  const premiumBot = document.getElementById('premiumBot');
+  const normalLabel = document.getElementById('normalLabel');
+  const premiumLabel = document.getElementById('premiumLabel');
+  const orderBtn = document.getElementById('orderBtn');
+
+  function clearAll() {
+    normalBot.classList.remove('selected');
+    premiumBot.classList.remove('selected');
+    normalLabel.innerHTML = '<i class="fas fa-hand-pointer"></i> ক্লিক করে সিলেক্ট করুন';
+    premiumLabel.innerHTML = '<i class="fas fa-hand-pointer"></i> ক্লিক করে সিলেক্ট করুন';
+  }
+
+  normalBot.addEventListener('click', () => {
+    clearAll();
+    normalBot.classList.add('selected');
+    normalLabel.innerHTML = '<i class="fas fa-check-circle"></i> সিলেক্ট হয়েছে — অর্ডার করতে প্রস্তুত';
+    selectedType = 'normal';
+  });
+
+  premiumBot.addEventListener('click', () => {
+    clearAll();
+    premiumBot.classList.add('selected');
+    premiumLabel.innerHTML = '<i class="fas fa-check-circle"></i> সিলেক্ট হয়েছে — অর্ডার করতে প্রস্তুত';
+    selectedType = 'premium';
+  });
+
+  orderBtn.addEventListener('click', () => {
+    if (selectedType === 'normal') {
+      window.open("https://api.whatsapp.com/send?phone=8801978198285&text=আসসালামু আলাইকুম FUHX VAI আমি 2 মাসের জন্য 700 টাকায় GUILD TCP Normal Plan কিনতে চাই", '_blank');
+    } else if (selectedType === 'premium') {
+      window.open("https://api.whatsapp.com/send?phone=8801978198285&text=আসসালামু আলাইকুম FUHX VAI আমি 2 মাসের জন্য 1200 টাকায় GUILD TCP Premium Plan কিনতে চাই", '_blank');
+    } else {
+      orderBtn.style.background = 'linear-gradient(95deg, #660000, #cc0000)';
+      orderBtn.innerHTML = '<i class="fas fa-exclamation-triangle"></i> আগে একটি প্ল্যান সিলেক্ট করুন!';
+      setTimeout(() => {
+        orderBtn.style.background = '';
+        orderBtn.innerHTML = '<i class="fab fa-whatsapp"></i> অর্ডার করুন';
+      }, 2000);
+    }
+  });
+</script>
+</body>
+</html>

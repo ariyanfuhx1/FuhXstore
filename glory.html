@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+  <title>FUHX STORE — Guild Glory | পাইকারি দামে কিনুন</title>
+  <meta name="description" content="পাইকারি দামে প্রিমিয়াম GUILD GLORY কিনুন। ১ লাখ থেকে আড়াই লাখ GLORY মাত্র ৩০০ টাকায়।">
+
+  <link rel="icon" type="image/png" href="https://i.postimg.cc/wMQHjhM1/Picsart-26-05-29-14-04-15-653.png">
+  <link rel="apple-touch-icon" href="https://i.postimg.cc/wMQHjhM1/Picsart-26-05-29-14-04-15-653.png">
+  <meta property="og:image" content="https://i.postimg.cc/wMQHjhM1/Picsart-26-05-29-14-04-15-653.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --primary: #0061FF;
+      --accent: #00D4FF;
+      --bg: #050D1A;
+      --card: rgba(10,22,45,0.85);
+      --border: rgba(0,97,255,0.25);
+      --border-glow: rgba(0,212,255,0.4);
+      --text: #E8F4FF;
+      --text-sub: #7BA3CC;
+      --gold: #FFD700;
+      --green: #00E676;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+
+    body {
+      background: var(--bg);
+      font-family: 'Hind Siliguri', sans-serif;
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 50% at 30% 20%, rgba(255,215,0,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 40% at 70% 80%, rgba(0,97,255,0.1) 0%, transparent 60%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,215,0,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,97,255,0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 1.2rem 1rem 3rem;
+      position: relative;
+      z-index: 2;
+      animation: fadeUp 0.5s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(0,97,255,0.1);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 5px 14px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-sub);
+      text-decoration: none;
+      margin-bottom: 1rem;
+      transition: all 0.2s;
+    }
+
+    .back-btn:hover {
+      background: rgba(0,97,255,0.2);
+      color: var(--text);
+      transform: translateX(-3px);
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .header h1 {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: clamp(1.7rem, 7vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: 1px;
+      background: linear-gradient(135deg, #FFFFFF, var(--gold), #FFA500);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 15px rgba(255,215,0,0.4));
+    }
+
+    .header p {
+      font-size: 0.8rem;
+      color: var(--text-sub);
+      margin-top: 5px;
+    }
+
+    .header-line {
+      width: 60px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 10px auto 0;
+    }
+
+    .banner-card {
+      position: relative;
+      border-radius: 1.4rem;
+      overflow: hidden;
+      border: 1px solid rgba(255,215,0,0.25);
+      box-shadow: 0 0 25px rgba(255,215,0,0.1), 0 20px 40px rgba(0,0,0,0.4);
+      margin-bottom: 1.4rem;
+      transition: all 0.3s ease;
+    }
+
+    .banner-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 40px rgba(255,215,0,0.2), 0 25px 45px rgba(0,0,0,0.5);
+    }
+
+    .banner-card img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+    }
+
+    .section-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-sub);
+      margin: 1.2rem 0 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(255,215,0,0.2), transparent);
+    }
+
+    /* GLORY CARD */
+    .glory-card {
+      background: var(--card);
+      border: 1px solid rgba(255,215,0,0.2);
+      border-radius: 1.6rem;
+      padding: 1.8rem 1.4rem;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.2);
+      backdrop-filter: blur(10px);
+      position: relative;
+      overflow: hidden;
+      animation: softGlow 3s infinite alternate;
+    }
+
+    @keyframes softGlow {
+      from { box-shadow: 0 0 10px rgba(255,215,0,0.1), 0 10px 20px rgba(0,0,0,0.3); }
+      to { box-shadow: 0 0 25px rgba(255,215,0,0.2), 0 15px 30px rgba(0,0,0,0.3); }
+    }
+
+    .glory-card:hover {
+      transform: translateY(-5px) scale(1.01);
+      border-color: rgba(255,215,0,0.5);
+      animation: none;
+      box-shadow: 0 0 40px rgba(255,215,0,0.25), 0 25px 40px rgba(0,0,0,0.4);
+    }
+
+    .glory-card.selected {
+      border-color: var(--gold);
+      background: rgba(255,215,0,0.06);
+      animation: none;
+      box-shadow: 0 0 40px rgba(255,215,0,0.3), 0 20px 35px rgba(0,0,0,0.4);
+      transform: scale(1.01);
+    }
+
+    .glory-icon {
+      font-size: 3.5rem;
+      margin-bottom: 0.8rem;
+      display: inline-block;
+      animation: float 2.5s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .glory-card h3 {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: clamp(1.5rem, 6.5vw, 2.1rem);
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+    }
+
+    .glory-price {
+      font-family: 'Rajdhani', sans-serif;
+      font-size: clamp(1.5rem, 6vw, 2rem);
+      font-weight: 700;
+      color: var(--green);
+      margin: 0.4rem 0;
+    }
+
+    .glory-range {
+      font-size: clamp(0.9rem, 4vw, 1.1rem);
+      font-weight: 600;
+      color: var(--gold);
+      margin: 0.3rem 0 0.8rem;
+    }
+
+    /* INFO NOTES */
+    .info-notes {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .info-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      background: rgba(255,215,0,0.07);
+      border: 1px solid rgba(255,215,0,0.15);
+      border-radius: 1rem;
+      padding: 0.7rem 0.9rem;
+      font-size: 0.75rem;
+      color: #CCAA44;
+      text-align: left;
+    }
+
+    .info-note.blue {
+      background: rgba(0,212,255,0.07);
+      border-color: rgba(0,212,255,0.15);
+      color: var(--accent);
+    }
+
+    .info-note i {
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* SELECT LABEL */
+    .select-label {
+      margin-top: 1rem;
+      font-size: 0.78rem;
+      color: var(--text-sub);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .glory-card.selected .select-label {
+      color: var(--green);
+    }
+
+    /* ORDER BUTTON */
+    .order-btn {
+      width: 100%;
+      background: linear-gradient(95deg, #AA8800, #FFD700, #FFA500);
+      border: none;
+      padding: 1rem;
+      font-family: 'Rajdhani', sans-serif;
+      font-size: clamp(1.1rem, 5vw, 1.3rem);
+      font-weight: 700;
+      color: #050D1A;
+      border-radius: 3rem;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 20px rgba(255,215,0,0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 1.2rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .order-btn:hover {
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 15px 30px rgba(255,215,0,0.45);
+    }
+
+    .order-btn:active { transform: scale(0.98); }
+
+    .order-row {
+      display: flex;
+      gap: 0.7rem;
+      margin-top: 0.8rem;
+    }
+
+    .order-alt-btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 0.75rem;
+      border-radius: 3rem;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: all 0.25s;
+      border: 1px solid;
+    }
+
+    .wa-btn { background: rgba(37,211,102,0.1); border-color: rgba(37,211,102,0.3); color: #25D366; }
+    .wa-btn:hover { background: rgba(37,211,102,0.2); box-shadow: 0 0 20px rgba(37,211,102,0.25); transform: translateY(-2px); }
+    .tg-btn { background: rgba(0,136,204,0.1); border-color: rgba(0,136,204,0.3); color: #0088CC; }
+    .tg-btn:hover { background: rgba(0,136,204,0.2); box-shadow: 0 0 20px rgba(0,136,204,0.25); transform: translateY(-2px); }
+
+    @media (max-width: 420px) {
+      .container { padding: 1rem 0.8rem 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> হোমে ফিরুন</a>
+
+  <div class="header">
+    <h1><i class="fas fa-trophy"></i> GUILD GLORY <i class="fas fa-crown"></i></h1>
+    <p>FUHX STORE — প্রিমিয়াম গিল্ড আপগ্রেড সেন্টার</p>
+    <div class="header-line"></div>
+  </div>
+
+  <div class="banner-card">
+    <img src="https://i.postimg.cc/zXCmbX02/20260407-011235.jpg" alt="FUHX FF Guild Glory Banner">
+  </div>
+
+  <div class="section-label"><i class="fas fa-chart-line" style="font-size:0.7rem;color:var(--gold);"></i> গ্লোরি প্যাকেজ</div>
+
+  <div class="glory-card" id="gloryCard">
+    <div class="glory-icon">🏆</div>
+    <h3>GUILD GLORY</h3>
+    <div class="glory-price">মাত্র ৳৩০০</div>
+    <div class="glory-range">📈 ১ লাখ — আড়াই লাখ GLORY</div>
+
+    <div class="info-notes">
+      <div class="info-note">
+        <i class="fas fa-star"></i>
+        <span>বিশেষ সুবিধা: GUILD LEVEL 1 হলে একবারে 5 লেভেল হয়ে যাবে!</span>
+      </div>
+      <div class="info-note blue">
+        <i class="fas fa-info-circle"></i>
+        <span>GUILD 7 LEVEL করতে ৪ থেকে ৫ লাখ GLORY লাগে</span>
+      </div>
+    </div>
+
+    <div class="select-label" id="selectLabel">
+      <i class="fas fa-hand-pointer"></i> ক্লিক করে সিলেক্ট করুন
+    </div>
+  </div>
+
+  <button class="order-btn" id="orderBtn">
+    <i class="fab fa-whatsapp"></i> অর্ডার করুন
+  </button>
+
+  <div class="order-row">
+    <a href="https://chat.whatsapp.com/KFwii77LV9n0uwbBkumYyf" target="_blank" class="order-alt-btn wa-btn">
+      <i class="fab fa-whatsapp"></i> WhatsApp Group
+    </a>
+    <a href="https://t.me/Fuhxff" target="_blank" class="order-alt-btn tg-btn">
+      <i class="fab fa-telegram"></i> Telegram
+    </a>
+  </div>
+
+</div>
+
+<script>
+  const gloryCard = document.getElementById('gloryCard');
+  const orderBtn = document.getElementById('orderBtn');
+  const selectLabel = document.getElementById('selectLabel');
+  let isSelected = false;
+
+  gloryCard.addEventListener('click', () => {
+    isSelected = !isSelected;
+    gloryCard.classList.toggle('selected', isSelected);
+    selectLabel.innerHTML = isSelected
+      ? '<i class="fas fa-check-circle"></i> সিলেক্ট হয়েছে — অর্ডার করতে প্রস্তুত'
+      : '<i class="fas fa-hand-pointer"></i> ক্লিক করে সিলেক্ট করুন';
+  });
+
+  orderBtn.addEventListener('click', () => {
+    if (isSelected) {
+      window.open("https://api.whatsapp.com/send?phone=8801978198285&text=আসসালামু আলাইকুম FUHX VAI আমি GUILD GLORY কিনতে চাই", '_blank');
+    } else {
+      orderBtn.style.background = 'linear-gradient(95deg, #660000, #cc0000)';
+      orderBtn.style.color = '#fff';
+      orderBtn.innerHTML = '<i class="fas fa-exclamation-triangle"></i> আগে কার্ডে ক্লিক করুন!';
+      setTimeout(() => {
+        orderBtn.style.background = '';
+        orderBtn.style.color = '';
+        orderBtn.innerHTML = '<i class="fab fa-whatsapp"></i> অর্ডার করুন';
+      }, 2000);
+      gloryCard.style.border = '2px solid rgba(255,50,50,0.5)';
+      setTimeout(() => { gloryCard.style.border = ''; }, 1000);
+    }
+  });
+</script>
+</body>
+</html>
